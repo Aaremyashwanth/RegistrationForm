@@ -1,0 +1,38 @@
+
+.btn{
+    height: 40px;
+    width: 92%;
+    margin-left: 15px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+}
+.create{
+    background-color: blue;
+    color: white;
+    border-color: blue;
+    font-size: medium;
+    
+}
+.login{
+    background-color:rgb(220, 99, 220);
+    color: rgb(0, 0, 0);
+    border-color:rgb(220, 99, 220);
+    font-size: medium;
+    
+}
+.heading{
+    margin-left: 20px;
+}
+p{
+    font-size: large;
+    font-weight: 400;
+    
+}
+.welcome{
+    align-self: center;
+  justify-self:center ;
+  /* border: 2px solid rgb(227, 73, 73); */
+  width: 375px;
+  height: 820px;
+  align-content: end;
+}

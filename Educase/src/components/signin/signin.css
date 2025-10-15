@@ -1,0 +1,32 @@
+.signincontainer{
+   margin-left: 15px;
+
+}
+.form input{
+    height: 40px;
+    width: 90%;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    
+}
+.form button{
+   margin-top: 30px;
+    height: 42px;
+    width: 92%;
+    
+   margin-top: 5px;
+    border-radius: 10px;
+}
+.form label{
+    margin-left: 13px;
+   color: blue;
+    position: absolute;
+    margin-top: 8px;
+    background-color: rgb(255, 255, 255);
+}
+.loginbtn{
+    /* border: rgb(154, 154, 163); */
+    /* border-color:gray ; */
+    border: none;
+    font-size: medium;
+}
